@@ -132,7 +132,6 @@ Noodle[] noodles;
 int selected = 0;
 boolean showDetails = true;
 
-
 // Colours used in platform & background.
 color backgroundColour = color(255, 241, 230);
 
@@ -141,7 +140,6 @@ color websiteColour = color(250, 250, 208);
 color phoneColour = color(158, 107, 23);
 color justEatColour = color(142, 182, 118);
 color uberColour = color(49, 112, 88);
-
 
 void setup() {
 
@@ -162,6 +160,7 @@ void setup() {
     noodles[i] = new Noodle(i, platform, payment, items);
   }
 }
+
 void draw() {
   
   background(backgroundColour);
@@ -188,7 +187,6 @@ void keyPressed() {
  
   // RIGHT ARROW: move to the next order.
   if (keyCode == RIGHT) {
-
     selected = selected + 1;
 
     if (selected >= noodles.length) {
