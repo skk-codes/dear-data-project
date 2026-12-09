@@ -25,7 +25,7 @@ The information I am collecting includes:
 - orders.csv -— My collected data in CSV format.
 - dear data collection.xlsx — My collected data in a spreadsheet.
 - Tangled_Orders.pde — My Processing sketch.
-- Noodle.pde  — Code used to create and display the noodle shapes for each order.
+- Noodle.pde  — Class for noodle is used to create and display the noodle shapes for each order.
 
 ## Progress
 
