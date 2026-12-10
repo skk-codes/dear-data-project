@@ -33,4 +33,4 @@ I have collected my data in a spreadsheet and uploaded it to GitHub as a CSV fil
 
 I have created my Processing sketch, chosen the background and colours, and created a Noodle class to represent each order using colourful, wavy lines.
 
-I have also completed the code to show different payment methods using dotted and solid lines. Users can move between orders using the LEFT and RIGHT arrow keys and show or hide the order details by pressing D.
+I have also completed the code to show different payment methods using dotted and solid waves. Users can interact with the sketch by using the Left and Right arrow keys as well as show or hide the order details by pressing D.
